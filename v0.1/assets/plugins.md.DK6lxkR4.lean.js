@@ -1,0 +1,1 @@
+import{_ as t,o as s,c as o,a3 as a}from"./chunks/framework.DwCXtCpD.js";const u=JSON.parse('{"title":"Plugins","description":"","frontmatter":{},"headers":[],"relativePath":"plugins.md","filePath":"plugins.md"}'),r={name:"plugins.md"};function d(i,e,n,c,l,h){return s(),o("div",null,[...e[0]||(e[0]=[a("",7)])])}const g=t(r,[["render",d]]);export{u as __pageData,g as default};

@@ -1,7 +1,12 @@
 [
   {
+    "version": "v0.1.x",
+    "title": "v0.1.x (latest)",
+    "path": "/v0.1/"
+  },
+  {
     "version": "v1.0.x",
-    "title": "v1.0.x (latest)",
+    "title": "v1.0.x (withdrawn)",
     "path": "/v1.0/"
   },
   {
